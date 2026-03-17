@@ -3,7 +3,7 @@ import { Moon, Sun, Plus } from 'lucide-react';
 import { SearchBar, type Filters } from './components/SearchBar';
 import { RecipeCard } from './components/RecipeCard';
 import { RankingSection } from './components/RankingSection';
-import "./styles/principal/index.css";
+import "../../styles/principal/index.css";
 
 interface Recipe {
   id: number;

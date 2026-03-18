@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { Search, ChevronDown } from 'lucide-react';
+import { Search, ChevronDown, Plus } from 'lucide-react';
+import { useNavigate } from 'react-router';
 
 export interface Filters {
   tiempos: string[];
@@ -12,6 +13,7 @@ interface SearchBarProps {
 }
 
 export function SearchBar({ onSearch, isDarkMode }: SearchBarProps) {
+  const navigate = useNavigate();
   const [searchQuery, setSearchQuery] = useState('');
   const [isFilterOpen, setIsFilterOpen] = useState(false);
   const [selectedFilters, setSelectedFilters] = useState<Filters>({
@@ -89,6 +91,23 @@ export function SearchBar({ onSearch, isDarkMode }: SearchBarProps) {
                 ? 'bg-slate-800 border-slate-700' 
                 : 'bg-white border-gray-100'
             }`}>
+              {/* Nueva Categoría Button */}
+              <div className={`p-2 border-b transition-colors duration-300 ${
+                isDarkMode ? 'border-slate-700' : 'border-gray-100'
+              }`}>
+                <button
+                  onClick={() => navigate('/nueva-categoria')}
+                  className={`w-full flex items-center justify-center gap-2 px-3 py-2 rounded-lg transition-colors text-sm font-medium ${
+                    isDarkMode
+                      ? 'bg-[#F49E4C]/20 text-[#F4CF85] hover:bg-[#F49E4C]/30'
+                      : 'bg-[#F49E4C]/10 text-[#2D728F] hover:bg-[#F49E4C]/20'
+                  }`}
+                >
+                  <Plus className="w-4 h-4" />
+                  Nueva Categoría
+                </button>
+              </div>
+
               {/* Tiempos Section */}
               <div className={`border-b transition-colors duration-300 ${
                 isDarkMode ? 'border-slate-700' : 'border-gray-100'

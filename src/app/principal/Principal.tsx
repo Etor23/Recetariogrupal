@@ -3,7 +3,6 @@ import { Moon, Sun, Plus } from 'lucide-react';
 import { SearchBar, type Filters } from './components/SearchBar';
 import { RecipeCard } from './components/RecipeCard';
 import { RankingSection } from './components/RankingSection';
-import "./styles/principal/index.css";
 
 interface Recipe {
   id: number;
@@ -140,35 +139,30 @@ export default function App() {
   };
 
   return (
-    <div className={`min-h-screen transition-colors duration-300 ${
-      isDarkMode 
-        ? 'bg-gradient-to-b from-slate-900 to-slate-800' 
+    <div className={`min-h-screen transition-colors duration-300 ${isDarkMode
+        ? 'bg-gradient-to-b from-slate-900 to-slate-800'
         : 'bg-gradient-to-b from-gray-50 to-white'
-    }`}>
-      {/* Header */}
-      <header className={`border-b transition-colors duration-300 ${
-        isDarkMode 
-          ? 'bg-slate-900 border-slate-700' 
-          : 'bg-white border-gray-100'
       }`}>
+      {/* Header */}
+      <header className={`border-b transition-colors duration-300 ${isDarkMode
+          ? 'bg-slate-900 border-slate-700'
+          : 'bg-white border-gray-100'
+        }`}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
           <div className="flex items-center justify-between">
             <div>
-              <h1 className={`text-3xl transition-colors duration-300 ${
-                isDarkMode ? 'text-[#F4CF85]' : 'text-[#2D728F]'
-              }`}>Mi Recetario</h1>
-              <p className={`mt-1 transition-colors duration-300 ${
-                isDarkMode ? 'text-[#3B8EA5]/80' : 'text-[#3B8EA5]'
-              }`}>Descubre y comparte deliciosas recetas</p>
+              <h1 className={`text-3xl transition-colors duration-300 ${isDarkMode ? 'text-[#F4CF85]' : 'text-[#2D728F]'
+                }`}>Mi Recetario</h1>
+              <p className={`mt-1 transition-colors duration-300 ${isDarkMode ? 'text-[#3B8EA5]/80' : 'text-[#3B8EA5]'
+                }`}>Descubre y comparte deliciosas recetas</p>
             </div>
             <div className="flex items-center gap-3">
-              <button 
+              <button
                 onClick={() => setIsDarkMode(!isDarkMode)}
-                className={`p-2 rounded-lg transition-colors ${
-                  isDarkMode 
-                    ? 'hover:bg-slate-800 text-[#F49E4C]' 
+                className={`p-2 rounded-lg transition-colors ${isDarkMode
+                    ? 'hover:bg-slate-800 text-[#F49E4C]'
                     : 'hover:bg-gray-100 text-gray-600'
-                }`}
+                  }`}
               >
                 {isDarkMode ? (
                   <Sun className="w-5 h-5" />
@@ -186,11 +180,10 @@ export default function App() {
       </header>
 
       {/* Search Section */}
-      <div className={`py-8 transition-colors duration-300 ${
-        isDarkMode 
-          ? 'bg-gradient-to-b from-slate-900 to-slate-800/50' 
+      <div className={`py-8 transition-colors duration-300 ${isDarkMode
+          ? 'bg-gradient-to-b from-slate-900 to-slate-800/50'
           : 'bg-gradient-to-b from-white to-gray-50/50'
-      }`}>
+        }`}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SearchBar onSearch={handleSearch} isDarkMode={isDarkMode} />
         </div>
@@ -201,9 +194,8 @@ export default function App() {
 
       {/* Recipes Grid */}
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <p className={`mb-6 transition-colors duration-300 ${
-          isDarkMode ? 'text-[#3B8EA5]' : 'text-[#3B8EA5]'
-        }`}>
+        <p className={`mb-6 transition-colors duration-300 ${isDarkMode ? 'text-[#3B8EA5]' : 'text-[#3B8EA5]'
+          }`}>
           {filteredRecipes.length} {filteredRecipes.length === 1 ? 'receta encontrada' : 'recetas encontradas'}
         </p>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -221,12 +213,10 @@ export default function App() {
 
         {filteredRecipes.length === 0 && (
           <div className="text-center py-16">
-            <p className={`text-lg transition-colors duration-300 ${
-              isDarkMode ? 'text-gray-400' : 'text-gray-500'
-            }`}>No se encontraron recetas</p>
-            <p className={`mt-2 transition-colors duration-300 ${
-              isDarkMode ? 'text-gray-500' : 'text-gray-400'
-            }`}>Intenta con otros términos de búsqueda</p>
+            <p className={`text-lg transition-colors duration-300 ${isDarkMode ? 'text-gray-400' : 'text-gray-500'
+              }`}>No se encontraron recetas</p>
+            <p className={`mt-2 transition-colors duration-300 ${isDarkMode ? 'text-gray-500' : 'text-gray-400'
+              }`}>Intenta con otros términos de búsqueda</p>
           </div>
         )}
       </main>

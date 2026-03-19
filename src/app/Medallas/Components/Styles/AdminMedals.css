@@ -1,0 +1,102 @@
+.admin-container {
+  padding: 20px;
+  font-family: sans-serif;
+  background-color: var(--bg-card);
+  color: var(--text-primary);
+  border-radius: 12px;
+}
+
+.btn {
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  line-height: 1;
+  padding: 0.6rem;
+  cursor: pointer;
+  margin: 5px;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn-primary {
+  background-color: var(--btn-primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--btn-primary-hover);
+}
+
+.btn-secondary {
+  background-color: var(--btn-secondary);
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: var(--btn-secondary-hover);
+}
+
+.btn-danger {
+  background-color: var(--btn-danger);
+  color: black;
+}
+
+.btn-danger:hover {
+  background-color: var(--btn-danger-hover);
+}
+
+.btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.medals-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.medals-table th,
+.medals-table td {
+  /* border: 1px solid #ddd; */
+  padding: 8px;
+  text-align: left;
+}
+
+.medals-table th {
+  background-color: var(--table-header);
+  color: var(--text-primary);
+}
+
+.medals-table tr:nth-child(even) {
+  background-color: var(--table-row-alt);
+}
+
+.detail-section {
+  margin-top: 20px;
+  padding: 15px;
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  background-color: var(--bg-card);
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0;
+  background: var(--table-row-alt);
+}
+
+.users-table th,
+.users-table td {
+  border: 1px solid var(--accent);
+  padding: 6px;
+  text-align: left;
+}
+
+.users-table th {
+  background-color: var(--table-header);
+  color: var(--text-primary);
+}

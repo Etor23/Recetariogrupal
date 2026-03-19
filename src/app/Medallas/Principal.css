@@ -1,0 +1,59 @@
+:root {
+  /* 🌙 MODO OSCURO (default) */
+  --bg-main: #1A2332;
+  --bg-card: #233446;
+  --bg-input: #172332;
+  --text-primary: #CFCFD1;
+  --accent: #2389A6;
+
+  --btn-primary: #2D728F;
+  --btn-primary-hover: #3B8EA5;
+
+  --btn-secondary: #F49E4C;
+  --btn-secondary-hover: #e08e3a;
+
+  --btn-danger: #AB3428;
+  --btn-danger-hover: #8a2a1f;
+
+  --table-header: #2D728F;
+  --table-row-alt: #2a3a4d;
+}
+
+/* ☀️ MODO CLARO */
+.light {
+  --bg-main: #FFFFFF;
+  --bg-card: #F5F5F5;
+  --bg-input: #FFFFFF;
+  --text-primary: #222222;
+  --accent: #2D728F;
+
+  --table-header: #2D728F;
+  --table-row-alt: #F5EE9E;
+}
+
+.app {
+  font-family: sans-serif;
+  padding: 20px;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  min-height: 100vh;
+  padding: 20px;
+  margin: 20px;
+}
+
+.views {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+}
+
+* {
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
